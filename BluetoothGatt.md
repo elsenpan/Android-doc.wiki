@@ -1,0 +1,1 @@
+Bluetooth GATT Profile提供了和外设进行通信的功能
